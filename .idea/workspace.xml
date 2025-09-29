@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8a3594e9-9322-429f-a62f-0bf2561e0a25" name="Changes" comment="menu">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/Format.java" afterDir="false" />
+    <list default="true" id="8a3594e9-9322-429f-a62f-0bf2561e0a25" name="Changes" comment="format">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/CompareNumbers.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/MethodPractice.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,6 +35,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.CompareNumbers.executor": "Run",
     "Application.Format.executor": "Run",
     "Application.Hello.executor": "Run",
     "Application.Menu.executor": "Run",
@@ -43,7 +46,20 @@
     "kotlin-language-version-configured": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.Format">
+  <component name="RunManager" selected="Application.CompareNumbers">
+    <configuration name="CompareNumbers" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.pluralsight.CompareNumbers" />
+      <module name="MethodPractice" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.pluralsight.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Format" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.pluralsight.Format" />
       <module name="MethodPractice" />
@@ -85,6 +101,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.CompareNumbers" />
         <item itemvalue="Application.Format" />
         <item itemvalue="Application.Menu" />
         <item itemvalue="Application.Hello" />
@@ -124,7 +141,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759171511236</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="format">
+      <option name="closed" value="true" />
+      <created>1759171848485</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1759171848485</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -142,6 +167,7 @@
     <MESSAGE value="sayHello" />
     <MESSAGE value="greeting methods" />
     <MESSAGE value="menu" />
-    <option name="LAST_COMMIT_MESSAGE" value="menu" />
+    <MESSAGE value="format" />
+    <option name="LAST_COMMIT_MESSAGE" value="format" />
   </component>
 </project>
